@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+web/node_modules/
+launcher-web/node_modules/
+dist/
+!internal/launcherui/dist/
+!internal/launcherui/dist/**
+
+# Local runtime data
+data/
+pgsql/
+services/telemetry/DB/
+services/telemetry/Logs/*.bin
+services/telemetry/Logs/*.log
+services/telemetry/Logs/*.tlog
+services/telemetry/Logs/*.rlog
+
+# Local secrets / databases
+.env
+.env.*
+*.db
+*.sqlite
+*.sqlite3
+*.pem
+*.key
+
+# Local build leftovers
+*.dll
+*.so
+*.dylib
+*.bak
+*.tmp
+*.old
+/agent.pid
+/env-request.json
+
+# Go build artifacts
+/firpk-server
+/firpk-server.exe
+/firpk-agent
+/firpk-agent.exe
+/firpk-launcher
+/firpk-launcher.exe
+/firpkctl
+/firpkctl.exe
+/firpk-desktop
+/firpk-desktop.exe
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Working task files
+todo
+TZ*
+
+# Suggestions
+suggestion/*
+*.doc
+*.docx

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "experimental": {
+    "todo": true
+  },
+  "permissions": [
+    { "action": "external_directory", "resource": "D:/opencode__stash/*", "effect": "allow" },
+    { "action": "edit", "resource": "D:/opencode__stash/*", "effect": "allow" }
+  ],
+  "watcher": {
+    "ignore": [
+      ".git/**",
+      ".venv/**",
+      "**/__pycache__/**",
+      "**/*.pyc",
+      "node_modules/**",
+      "dist/**",
+      ".idea/**",
+      ".vscode/**",
+      "**/.DS_Store",
+      "**/*.log",
+      "services/telemetry/Logs/**",
+      "services/telemetry/DB/**",
+      "*.rar"
+    ]
+  }
+}
