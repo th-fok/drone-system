@@ -1,63 +1,47 @@
-# Python
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.idea/
+.vscode/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Dependencies and build output
+node_modules/
+dist/
+build/
+.venv/
 __pycache__/
 *.py[cod]
-.venv/
-.pytest_cache/
-web/node_modules/
-launcher-web/node_modules/
-dist/
-!internal/launcherui/dist/
-!internal/launcherui/dist/**
 
 # Local runtime data
 data/
 pgsql/
-services/telemetry/DB/
-services/telemetry/Logs/*.bin
-services/telemetry/Logs/*.log
-services/telemetry/Logs/*.tlog
-services/telemetry/Logs/*.rlog
-
-# Local secrets / databases
-.env
-.env.*
 *.db
 *.sqlite
 *.sqlite3
-*.pem
-*.key
 
-# Local build leftovers
-*.dll
-*.so
-*.dylib
+# Handover archives
+to_send/**/*.zip
+to_send/**/*.rar
+
+# Archives and temporary files
 *.bak
 *.tmp
 *.old
-/agent.pid
-/env-request.json
+*.rar
 
-# Go build artifacts
-/firpk-server
-/firpk-server.exe
-/firpk-agent
-/firpk-agent.exe
-/firpk-launcher
-/firpk-launcher.exe
-/firpkctl
-/firpkctl.exe
-/firpk-desktop
-/firpk-desktop.exe
+# Unapproved material
+suggestion/
 
-# OS
-.DS_Store
-Thumbs.db
-
-# Working task files
+# Working files
+AGENTS.md
+opencode.json
 todo
-TZ*
-
-# Suggestions
-suggestion/*
-*.doc
-*.docx

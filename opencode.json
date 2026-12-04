@@ -1,26 +1,53 @@
 {
   "$schema": "https://opencode.ai/config.json",
+  "instructions": ["AGENTS.md", "context/WORKSPACE.md"],
   "experimental": {
     "todo": true
   },
-  "permissions": [
-    { "action": "external_directory", "resource": "D:/opencode__stash/*", "effect": "allow" },
-    { "action": "edit", "resource": "D:/opencode__stash/*", "effect": "allow" }
-  ],
+  "permission": {
+    "edit": "allow",
+    "read": "allow",
+    "external_directory": {
+      "D:/opencode__stash/**": "allow"
+    },
+    "bash": {
+      "*": "allow",
+      "rm -rf *": "ask",
+      "git push*": "ask",
+      "git reset --hard*": "ask",
+      "git clean*": "ask",
+      "git filter-branch*": "ask"
+    },
+    "skill": {
+      "*": "allow",
+      "find-skills": "deny",
+      "git-guardrails-claude-code": "deny",
+      "migrate-to-shoehorn": "deny",
+      "report": "deny",
+      "scaffold-exercises": "deny"
+    },
+    "webfetch": "allow",
+    "websearch": "allow"
+  },
   "watcher": {
     "ignore": [
       ".git/**",
+      "node_modules/**",
+      "dist/**",
+      "build/**",
       ".venv/**",
       "**/__pycache__/**",
       "**/*.pyc",
-      "node_modules/**",
-      "dist/**",
+      "data/**",
+      "pgsql/**",
+      "suggestion/**",
+      "to_send/**/*.zip",
+      "to_send/**/*.rar",
+      "context/architecture-ru.docx",
       ".idea/**",
       ".vscode/**",
-      "**/.DS_Store",
       "**/*.log",
-      "services/telemetry/Logs/**",
-      "services/telemetry/DB/**",
+      "**/.DS_Store",
       "*.rar"
     ]
   }
